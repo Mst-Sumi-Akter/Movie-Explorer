@@ -29,9 +29,7 @@ Show data and images are provided by [TVMaze](https://www.tvmaze.com/), used und
 
 ## Source structure :
 
-text
-src/
-	components/       Reusable UI components such as MovieCard
+   components/       Reusable UI components such as MovieCard
 	data/             Local fallback show data
 	utils/            Shared show formatting and summary helpers
 	assets/           Static project assets
@@ -65,6 +63,7 @@ A movie-related background image or gradient.
 Application title/heading.
 A short, engaging description.
 A Call-To-Action (CTA) button navigating to the Movie Listing Page.
+
 📐 UI Wireframe Example:
 
 ╭──────────────────────────────────────────────────────╮
@@ -79,10 +78,12 @@ A Call-To-Action (CTA) button navigating to the Movie Listing Page.
 │                 [   Explore Now ]                    │
 │                                                      │
 ╰──────────────────────────────────────────────────────╯
-Footer
+
+Footer:
 Application name.
 Copyright information (e.g., © 2026 MovieExplorer).
 Optional social media or GitHub links.
+
 2. Movie Listing Page
 Create a dedicated page where users can browse and search for movies.
 
