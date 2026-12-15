@@ -1,4 +1,4 @@
-### Repository Link: https://github.com/Mst-Sumi-Akter/Movie-Explorer
+## Repository Link: https://github.com/Mst-Sumi-Akter/Movie-Explorer
 
 ### Live Link: https://movie-explorer-smwc.vercel.app/
 
@@ -19,11 +19,11 @@ The production build can be checked with `npm run build`, and linting with `npm 
 
 ## Features :
 
-- Responsive poster grid with a featured-show hero
-- TVMaze `/shows` catalog and `/search/shows` title search
-- Genre filters, loading state, empty state, and API fallback selection
-- Detail modal with poster, network, year, genres, rating, and synopsis
-- Keyboard escape and backdrop click close behavior
+1. Responsive poster grid with a featured-show hero
+2. TVMaze `/shows` catalog and `/search/shows` title search
+3. Genre filters, loading state, empty state, and API fallback selection
+4. Detail modal with poster, network, year, genres, rating, and synopsis
+5. Keyboard escape and backdrop click close behavior
 
 Show data and images are provided by [TVMaze](https://www.tvmaze.com/), used under its [CC BY-SA license](https://creativecommons.org/licenses/by-sa/4.0/).
 
