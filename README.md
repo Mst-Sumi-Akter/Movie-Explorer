@@ -1,4 +1,4 @@
-## Repository Link: https://github.com/Mst-Sumi-Akter/Movie-Explorer
+### Repository Link: https://github.com/Mst-Sumi-Akter/Movie-Explorer
 
 ### Live Link: https://movie-explorer-smwc.vercel.app/
 
