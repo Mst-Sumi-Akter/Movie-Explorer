@@ -92,7 +92,7 @@ Create a dedicated page where users can browse and search for movies.
 Search Functionality
 Include a prominent Search bar at the top of the page. Users must be able to search by movie title.
 The movie grid should dynamically update based on the search query.
-** UI Wireframe Example:**
+UI Wireframe Example:
 
 ╭──────────────────────────────────────────────────────╮
 │  🔍 Search for a movie...                            │
@@ -172,8 +172,8 @@ Optional: Closable by clicking outside the modal (on the backdrop).
 📱 Responsive Design & UX
 The application must be fully responsive and provide a seamless experience across all devices:
 
-**Mobile: Single-column layout, stacked elements, touch-friendly buttons. ** ** ** ** ** ** ** ** ** ** **
-**Desktop: 3-4+ column grid for movie cards, optimized spacing. ** ** ** ** ** ** ** ** ** **
+**Mobile: Single-column layout, stacked elements, touch-friendly buttons. ** ** ** ** ** ** ** ** ** ** ** **
+**Desktop: 3-4+ column grid for movie cards, optimized spacing. ** ** ** ** ** ** ** ** ** ** **
 
 -----
 
